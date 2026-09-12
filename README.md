@@ -1,47 +1,27 @@
 # Hi, I'm Bora 👋
 
-I'm a Full-Stack Developer based in Ankara, Türkiye.
+Full-Stack Developer based in Ankara, Türkiye.
 
-I mostly work with React, TypeScript, Node.js, Vue.js, Python and FastAPI. I like building projects from the ground up, working on both frontend and backend parts, connecting APIs, fixing bugs and improving performance.
+I work with React, TypeScript, Node.js, Vue.js, Python and FastAPI.
 
 ## Projects
 
 ### Aviora
+Career management platform for tracking applications, interviews, analytics and career planning.
 
-Aviora is a career management platform I built to keep the job search process in one place.
-
-It includes application tracking, Kanban and list views, analytics, reporting, interview preparation, salary tracking and career planning.
-
-**Tech:** React · TypeScript · Python · PyWebView · Playwright · Vitest · Tailwind CSS
+**React · TypeScript · Python · Playwright**
 
 [Live Demo](https://aviora-eight.vercel.app/) · [Product Website](https://aviora-marketing.vercel.app/)
 
 ### Agent Evidence
+Security testing project for AI agents that can make or manage payments.
 
-Agent Evidence is a project focused on security testing for AI agents that can make or manage payments.
-
-I’m working on transaction flows, evidence, attack scenarios, rule-based checks and supporting API services.
-
-**Tech:** React · TypeScript · FastAPI · Python · Docker · pytest
+**React · TypeScript · FastAPI · Docker**
 
 ## Tech
 
-**Frontend**  
-React · TypeScript · JavaScript · Vue.js · HTML · CSS · Tailwind CSS
-
-**Backend**  
-Node.js · Python · FastAPI · REST APIs · SQL
-
-**Testing & Tools**  
-Playwright · Vitest · Jest · React Testing Library · Docker · Git
-
-## Currently
-
-- Working on Aviora
-- Building Agent Evidence
-- Improving my full-stack development skills
-- Open to remote Frontend, Full-Stack and Software Developer roles
+React · TypeScript · JavaScript · Node.js · Vue.js · Python · FastAPI · Playwright · Docker · Git
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/bora-aydn/) · [Aviora](https://aviora-marketing.vercel.app/)
+[LinkedIn](https://www.linkedin.com/in/bora-aydn/)
